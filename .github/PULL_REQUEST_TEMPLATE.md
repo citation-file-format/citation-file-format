@@ -8,7 +8,7 @@ Refs: #ISSUE_NUMBER
 
 **Review checklist**
 
-- [ ] Please check if the pull request is against the correct branch  
+- [ ] Please check if you have <ins>branched from the correct branch</ins>, and if the <ins>pull request is against the correct branch</ins>  
 (format/schema/semantic documentation changes: `develop`; typos, meta files, etc.: `main`)
 - [ ] Please check if all changes are recorded in `CHANGELOG.md` and adapt if necessary.
 - [ ] Please run tests locally.
