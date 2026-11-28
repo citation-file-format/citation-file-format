@@ -332,8 +332,7 @@ that case, `doi` can be used as shorthand for something like:<br><br>
 
 - **type**: (Array of) [`$defs.license-enum`](#defslicense-enum).
 - **required**: `false`
-- **description**: The [SPDX license identifier(s)](https://spdx.dev/ids/) for the license(s) under which the work is made available. When there are multiple
-licenses, it is assumed their relationship is OR, not AND.
+- **description**: The [SPDX license identifier(s)](https://spdx.dev/ids/) for the license(s) under which the work is made available. When there are multiple licenses, it is assumed their relationship is OR, not AND.
 - **usage**:<br><br>
     ```yaml
     license: Apache-2.0
@@ -345,7 +344,7 @@ licenses, it is assumed their relationship is OR, not AND.
     ```
     ```yaml
     license:
-     - GPL-3.0
+     - AGPL-3.0-or-later
      - GPL-3.0-or-later
     ```
 
