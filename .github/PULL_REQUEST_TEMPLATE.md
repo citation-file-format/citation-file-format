@@ -20,11 +20,8 @@ with something that reviewers should do to test and review your contribution!
 cd $(mktemp -d --tmpdir cff.XXXXXX)
 git clone https://github.com/citation-file-format/citation-file-format .
 git checkout <branch>
-python3 -m venv env
-source env/bin/activate
-pip install --upgrade pip wheel setuptools
-pip install -r requirements.txt
-pytest
+uv sync
+uv run pytest
 <do other things>
 ```
 <!-- 

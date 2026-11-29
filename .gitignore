@@ -1,5 +1,6 @@
 **/__pycache__
 .cache
+.venv/
 venv/
 venv37/
 venv3*/
