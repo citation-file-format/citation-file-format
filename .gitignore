@@ -1,8 +1,10 @@
 **/__pycache__
 .cache
+.venv/
 venv/
 venv37/
 venv3*/
+uv.lock
 .idea
 .vscode/
 

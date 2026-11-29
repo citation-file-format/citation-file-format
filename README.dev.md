@@ -7,16 +7,16 @@ testing. As their names suggest, `tests/examples-failing` contains examples of `
 validation, whereas `tests/examples-passing` contains files that should. In addition to these, we also extract CFF snippets from
 `schema-guide.md` and check that they are valid.
 
-Testing can be done using the regular `pytest` way. First, install the required dependencies used in testing:
+Testing can be done using [`uv`](https://docs.astral.sh/uv/) and `pytest`. First, install the required dependencies used in testing:
 
 ```shell
-python3 -m pip install -r requirements.txt
+uv sync
 ```
 
 Then run the tests with:
 
 ```shell
-pytest tests/ -v
+uv run pytest tests/ -v
 ```
 
 During the test, `CITATION.cff` files are validated against the schema from `schema.json` using `jsonschema`. You should expect
