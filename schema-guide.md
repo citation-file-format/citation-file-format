@@ -332,8 +332,7 @@ that case, `doi` can be used as shorthand for something like:<br><br>
 
 - **type**: (Array of) [`$defs.license-enum`](#defslicense-enum).
 - **required**: `false`
-- **description**: The [SPDX license identifier(s)](https://spdx.dev/ids/) for the license(s) under which the work is made available. When there are multiple
-licenses, it is assumed their relationship is OR, not AND.
+- **description**: The [SPDX license identifier(s)](https://spdx.dev/ids/) for the license(s) under which the work is made available. When there are multiple licenses, it is assumed their relationship is OR, not AND.
 - **usage**:<br><br>
     ```yaml
     license: Apache-2.0
@@ -345,7 +344,7 @@ licenses, it is assumed their relationship is OR, not AND.
     ```
     ```yaml
     license:
-     - GPL-3.0
+     - AGPL-3.0-or-later
      - GPL-3.0-or-later
     ```
 
@@ -1460,12 +1459,16 @@ authors:
 
 - **type**: `enum` with values:
     - `0BSD`
+    - `3D-Slicer-1.0`
     - `AAL`
     - `Abstyles`
     - `AdaCore-doc`
     - `Adobe-2006`
+    - `Adobe-Display-PostScript`
     - `Adobe-Glyph`
+    - `Adobe-Utopia`
     - `ADSL`
+    - `Advanced-Cryptics-Dictionary`
     - `AFL-1.1`
     - `AFL-1.2`
     - `AFL-2.0`
@@ -1479,11 +1482,16 @@ authors:
     - `AGPL-3.0-only`
     - `AGPL-3.0-or-later`
     - `Aladdin`
+    - `ALGLIB-Documentation`
+    - `AMD-newlib`
     - `AMDPLPA`
     - `AML`
+    - `AML-glslang`
     - `AMPAS`
     - `ANTLR-PD`
     - `ANTLR-PD-fallback`
+    - `any-OSI`
+    - `any-OSI-perl-modules`
     - `Apache-1.0`
     - `Apache-1.1`
     - `Apache-2.0`
@@ -1499,11 +1507,15 @@ authors:
     - `Artistic-1.0-cl8`
     - `Artistic-1.0-Perl`
     - `Artistic-2.0`
+    - `Artistic-dist`
+    - `Aspell-RU`
     - `ASWF-Digital-Assets-1.0`
     - `ASWF-Digital-Assets-1.1`
+    - `atc-game`
     - `Baekmuk`
     - `Bahyph`
     - `Barr`
+    - `bcrypt-Solar-Designer`
     - `Beerware`
     - `Bitstream-Charter`
     - `Bitstream-Vera`
@@ -1512,17 +1524,28 @@ authors:
     - `blessing`
     - `BlueOak-1.0.0`
     - `Boehm-GC`
+    - `Boehm-GC-without-fee`
+    - `BOLA-1.1`
     - `Borceux`
+    - `Brian-Gladman-2-Clause`
     - `Brian-Gladman-3-Clause`
+    - `Brian-Gladman-3-Clause-no-conversion`
     - `BSD-1-Clause`
     - `BSD-2-Clause`
+    - `BSD-2-Clause-Darwin`
+    - `BSD-2-Clause-first-lines`
     - `BSD-2-Clause-FreeBSD`
     - `BSD-2-Clause-NetBSD`
     - `BSD-2-Clause-Patent`
+    - `BSD-2-Clause-pkgconf-disclaimer`
+    - `BSD-2-Clause-pos-unchanged`
     - `BSD-2-Clause-Views`
     - `BSD-3-Clause`
+    - `BSD-3-Clause-acpica`
     - `BSD-3-Clause-Attribution`
     - `BSD-3-Clause-Clear`
+    - `BSD-3-Clause-flex`
+    - `BSD-3-Clause-HP`
     - `BSD-3-Clause-LBNL`
     - `BSD-3-Clause-Modification`
     - `BSD-3-Clause-No-Military-License`
@@ -1530,19 +1553,29 @@ authors:
     - `BSD-3-Clause-No-Nuclear-License-2014`
     - `BSD-3-Clause-No-Nuclear-Warranty`
     - `BSD-3-Clause-Open-MPI`
+    - `BSD-3-Clause-OpenWebUI`
     - `BSD-3-Clause-Sun`
+    - `BSD-3-Clause-Tso`
     - `BSD-4-Clause`
     - `BSD-4-Clause-Shortened`
     - `BSD-4-Clause-UC`
     - `BSD-4.3RENO`
     - `BSD-4.3TAHOE`
     - `BSD-Advertising-Acknowledgement`
+    - `BSD-ask-to-endorse`
     - `BSD-Attribution-HPND-disclaimer`
     - `BSD-Inferno-Nettverk`
+    - `BSD-Mark-Modifications`
     - `BSD-Protection`
+    - `BSD-Source-alt-GPL`
+    - `BSD-Source-beginning-file`
     - `BSD-Source-Code`
+    - `BSD-Source-Code-no-disclaimer`
     - `BSD-Systemics`
+    - `BSD-Systemics-W3Works`
     - `BSL-1.0`
+    - `Buddy`
+    - `Bugroff`
     - `BUSL-1.1`
     - `bzip2-1.0.5`
     - `bzip2-1.0.6`
@@ -1550,6 +1583,9 @@ authors:
     - `CAL-1.0`
     - `CAL-1.0-Combined-Work-Exception`
     - `Caldera`
+    - `Caldera-no-preamble`
+    - `CAPEC-tou`
+    - `Catharon`
     - `CATOSL-1.1`
     - `CC-BY-1.0`
     - `CC-BY-2.0`
@@ -1557,6 +1593,7 @@ authors:
     - `CC-BY-2.5-AU`
     - `CC-BY-3.0`
     - `CC-BY-3.0-AT`
+    - `CC-BY-3.0-AU`
     - `CC-BY-3.0-DE`
     - `CC-BY-3.0-IGO`
     - `CC-BY-3.0-NL`
@@ -1567,6 +1604,7 @@ authors:
     - `CC-BY-NC-2.5`
     - `CC-BY-NC-3.0`
     - `CC-BY-NC-3.0-DE`
+    - `CC-BY-NC-3.0-IGO`
     - `CC-BY-NC-4.0`
     - `CC-BY-NC-ND-1.0`
     - `CC-BY-NC-ND-2.0`
@@ -1602,6 +1640,8 @@ authors:
     - `CC-BY-SA-3.0-IGO`
     - `CC-BY-SA-4.0`
     - `CC-PDDC`
+    - `CC-PDM-1.0`
+    - `CC-SA-1.0`
     - `CC0-1.0`
     - `CDDL-1.0`
     - `CDDL-1.1`
@@ -1626,6 +1666,7 @@ authors:
     - `ClArtistic`
     - `Clips`
     - `CMU-Mach`
+    - `CMU-Mach-nodoc`
     - `CNRI-Jython`
     - `CNRI-Python`
     - `CNRI-Python-GPL-Compatible`
@@ -1640,17 +1681,25 @@ authors:
     - `CPOL-1.02`
     - `Cronyx`
     - `Crossword`
+    - `CryptoSwift`
     - `CrystalStacker`
     - `CUA-OPL-1.0`
     - `Cube`
     - `curl`
+    - `cve-tou`
     - `D-FSL-1.0`
+    - `DEC-3-Clause`
     - `diffmark`
     - `DL-DE-BY-2.0`
     - `DL-DE-ZERO-2.0`
     - `DOC`
+    - `DocBook-DTD`
+    - `DocBook-Schema`
+    - `DocBook-Stylesheet`
+    - `DocBook-XML`
     - `Dotseqn`
     - `DRL-1.0`
+    - `DRL-1.1`
     - `DSDP`
     - `dtoa`
     - `dvipdfm`
@@ -1666,6 +1715,9 @@ authors:
     - `EPL-1.0`
     - `EPL-2.0`
     - `ErlPL-1.1`
+    - `ESA-PL-permissive-2.4`
+    - `ESA-PL-strong-copyleft-2.4`
+    - `ESA-PL-weak-copyleft-2.4`
     - `etalab-2.0`
     - `EUDatagrid`
     - `EUPL-1.0`
@@ -1675,18 +1727,26 @@ authors:
     - `Fair`
     - `FBM`
     - `FDK-AAC`
+    - `FDK-MPEG-H`
     - `Ferguson-Twofish`
     - `Frameworx-1.0`
     - `FreeBSD-DOC`
     - `FreeImage`
     - `FSFAP`
+    - `FSFAP-no-warranty-disclaimer`
     - `FSFUL`
     - `FSFULLR`
+    - `FSFULLRSD`
     - `FSFULLRWD`
+    - `FSL-1.1-ALv2`
+    - `FSL-1.1-MIT`
     - `FTL`
     - `Furuseth`
     - `fwlw`
+    - `Game-Programming-Gems`
+    - `GCR-docs`
     - `GD`
+    - `generic-xts`
     - `GFDL-1.1`
     - `GFDL-1.1-invariants-only`
     - `GFDL-1.1-invariants-or-later`
@@ -1713,7 +1773,6 @@ authors:
     - `Glide`
     - `Glulxe`
     - `GLWTPL`
-    - `GNU-compiler-exception`
     - `gnuplot`
     - `GPL-1.0`
     - `GPL-1.0-only`
@@ -1736,20 +1795,44 @@ authors:
     - `GPL-3.0+`
     - `Graphics-Gems`
     - `gSOAP-1.3b`
+    - `gtkbook`
+    - `Gutmann`
     - `HaskellReport`
+    - `HDF5`
+    - `hdparm`
+    - `HIDAPI`
     - `Hippocratic-2.1`
+    - `Hippocratic-3.0-core`
     - `HP-1986`
     - `HP-1989`
     - `HPND`
     - `HPND-DEC`
+    - `HPND-doc`
+    - `HPND-doc-sell`
     - `HPND-export-US`
+    - `HPND-export-US-acknowledgement`
+    - `HPND-export-US-modify`
+    - `HPND-export2-US`
+    - `HPND-Fenneberg-Livingston`
+    - `HPND-INRIA-IMAG`
+    - `HPND-Intel`
+    - `HPND-Kevlin-Henney`
     - `HPND-Markus-Kuhn`
+    - `HPND-merchantability-variant`
+    - `HPND-MIT-disclaimer`
+    - `HPND-Netrek`
     - `HPND-Pbmplus`
+    - `HPND-sell-MIT-disclaimer-xserver`
     - `HPND-sell-regexpr`
     - `HPND-sell-variant`
+    - `HPND-sell-variant-critical-systems`
     - `HPND-sell-variant-MIT-disclaimer`
+    - `HPND-sell-variant-MIT-disclaimer-rev`
+    - `HPND-SMC`
     - `HPND-UC`
+    - `HPND-UC-export-US`
     - `HTMLTIDY`
+    - `hyphen-bulgarian`
     - `IBM-pibs`
     - `ICU`
     - `IEC-Code-Components-EULA`
@@ -1759,15 +1842,20 @@ authors:
     - `iMatix`
     - `Imlib2`
     - `Info-ZIP`
+    - `Informatica`
     - `Inner-Net-2.0`
+    - `InnoSetup`
     - `Intel`
     - `Intel-ACPI`
     - `Interbase-1.0`
     - `IPA`
     - `IPL-1.0`
     - `ISC`
+    - `ISC-Veillard`
+    - `ISO-permission`
     - `Jam`
     - `JasPer-2.0`
+    - `jove`
     - `JPL-image`
     - `JPNIC`
     - `JSON`
@@ -1793,6 +1881,7 @@ authors:
     - `LGPL-3.0+`
     - `LGPLLR`
     - `Libpng`
+    - `libpng-1.6.35`
     - `libpng-2.0`
     - `libselinux-1.0`
     - `libtiff`
@@ -1806,6 +1895,7 @@ authors:
     - `Linux-man-pages-copyleft-var`
     - `Linux-OpenIB`
     - `LOOP`
+    - `LPD-document`
     - `LPL-1.0`
     - `LPL-1.02`
     - `LPPL-1.0`
@@ -1813,29 +1903,39 @@ authors:
     - `LPPL-1.2`
     - `LPPL-1.3a`
     - `LPPL-1.3c`
+    - `lsof`
     - `Lucida-Bitmap-Fonts`
     - `LZMA-SDK-9.11-to-9.20`
     - `LZMA-SDK-9.22`
+    - `Mackerras-3-Clause`
+    - `Mackerras-3-Clause-acknowledgment`
     - `magaz`
+    - `mailprio`
     - `MakeIndex`
+    - `man2html`
     - `Martin-Birgmeier`
     - `McPhee-slideshow`
     - `metamail`
     - `Minpack`
+    - `MIPS`
     - `MirOS`
     - `MIT`
     - `MIT-0`
     - `MIT-advertising`
+    - `MIT-Click`
     - `MIT-CMU`
     - `MIT-enna`
     - `MIT-feh`
     - `MIT-Festival`
+    - `MIT-Khronos-old`
     - `MIT-Modern-Variant`
     - `MIT-open-group`
+    - `MIT-STK`
     - `MIT-testregex`
     - `MIT-Wu`
     - `MITNFA`
     - `MMIXware`
+    - `MMPL-1.0.1`
     - `Motosoto`
     - `MPEG-SSG`
     - `mpi-permissive`
@@ -1853,19 +1953,24 @@ authors:
     - `MulanPSL-2.0`
     - `Multics`
     - `Mup`
+    - `MVT-1.1`
     - `NAIST-2003`
     - `NASA-1.3`
     - `Naumen`
     - `NBPL-1.0`
+    - `NCBI-PD`
     - `NCGL-UK-2.0`
+    - `NCL`
     - `NCSA`
     - `Net-SNMP`
     - `NetCDF`
     - `Newsletr`
     - `NGPL`
+    - `ngrep`
     - `NICTA-1.0`
     - `NIST-PD`
     - `NIST-PD-fallback`
+    - `NIST-PD-TNT`
     - `NIST-Software`
     - `NLOD-1.0`
     - `NLOD-2.0`
@@ -1877,10 +1982,12 @@ authors:
     - `NPL-1.1`
     - `NPOSL-3.0`
     - `NRL`
+    - `NTIA-PD`
     - `NTP`
     - `NTP-0`
     - `Nunit`
     - `O-UDA-1.0`
+    - `OAR`
     - `OCCT-PL`
     - `OCLC-2.0`
     - `ODbL-1.0`
@@ -1917,35 +2024,47 @@ authors:
     - `OLDAP-2.8`
     - `OLFL-1.3`
     - `OML`
+    - `OpenMDW-1.0`
     - `OpenPBS-2.3`
     - `OpenSSL`
+    - `OpenSSL-standalone`
+    - `OpenVision`
     - `OPL-1.0`
     - `OPL-UK-3.0`
     - `OPUBL-1.0`
+    - `OSC-1.0`
     - `OSET-PL-2.1`
     - `OSL-1.0`
     - `OSL-1.1`
     - `OSL-2.0`
     - `OSL-2.1`
     - `OSL-3.0`
+    - `OSSP`
+    - `PADL`
+    - `ParaType-Free-Font-1.3`
     - `Parity-6.0.0`
     - `Parity-7.0.0`
     - `PDDL-1.0`
     - `PHP-3.0`
     - `PHP-3.01`
+    - `Pixar`
+    - `pkgconf`
     - `Plexus`
     - `pnmstitch`
     - `PolyForm-Noncommercial-1.0.0`
     - `PolyForm-Small-Business-1.0.0`
     - `PostgreSQL`
+    - `PPL`
     - `PSF-2.0`
     - `psfrag`
     - `psutils`
     - `Python-2.0`
     - `Python-2.0.1`
+    - `python-ldap`
     - `Qhull`
     - `QPL-1.0`
     - `QPL-1.0-INRIA-2004`
+    - `radvd`
     - `Rdisc`
     - `RHeCos-1.1`
     - `RPL-1.1`
@@ -1954,17 +2073,20 @@ authors:
     - `RSA-MD`
     - `RSCPL`
     - `Ruby`
-    - `SANE-exception`
+    - `Ruby-pty`
     - `SAX-PD`
+    - `SAX-PD-2.0`
     - `Saxpath`
     - `SCEA`
     - `SchemeReport`
     - `Sendmail`
     - `Sendmail-8.23`
+    - `Sendmail-Open-Source-1.1`
     - `SGI-B-1.0`
     - `SGI-B-1.1`
     - `SGI-B-2.0`
     - `SGI-OpenGL`
+    - `SGMLUG-PM`
     - `SGP4`
     - `SHL-0.5`
     - `SHL-0.51`
@@ -1973,10 +2095,13 @@ authors:
     - `SISSL-1.2`
     - `SL`
     - `Sleepycat`
+    - `SMAIL-GPL`
     - `SMLNJ`
     - `SMPPL`
     - `SNIA`
     - `snprintf`
+    - `SOFA`
+    - `softSurfer`
     - `Soundex`
     - `Spencer-86`
     - `Spencer-94`
@@ -1985,10 +2110,13 @@ authors:
     - `ssh-keyscan`
     - `SSH-OpenSSH`
     - `SSH-short`
+    - `SSLeay-standalone`
     - `SSPL-1.0`
     - `StandardML-NJ`
-    - `stunnel-exception`
     - `SugarCRM-1.1.3`
+    - `SUL-1.0`
+    - `Sun-PPP`
+    - `Sun-PPP-2000`
     - `SunPro`
     - `SWL`
     - `swrule`
@@ -1996,28 +2124,39 @@ authors:
     - `TAPR-OHL-1.0`
     - `TCL`
     - `TCP-wrappers`
+    - `TekHVC`
     - `TermReadKey`
-    - `Texinfo-exception`
+    - `TGPPL-1.0`
+    - `ThirdEye`
+    - `threeparttable`
     - `TMate`
     - `TORQUE-1.1`
     - `TOSL`
     - `TPDL`
     - `TPL-1.0`
+    - `TrustedQSL`
     - `TTWL`
     - `TTYP0`
     - `TU-Berlin-1.0`
     - `TU-Berlin-2.0`
+    - `Ubuntu-font-1.0`
     - `UCAR`
     - `UCL-1.0`
     - `ulem`
+    - `UMich-Merit`
+    - `Unicode-3.0`
     - `Unicode-DFS-2015`
     - `Unicode-DFS-2016`
     - `Unicode-TOU`
     - `UnixCrypt`
     - `Unlicense`
+    - `Unlicense-libtelnet`
+    - `Unlicense-libwhirlpool`
+    - `UnRAR`
     - `UPL-1.0`
     - `URT-RLE`
     - `Vim`
+    - `Vixie-Cron`
     - `VOSTROM`
     - `VSL-1.0`
     - `W3C`
@@ -2026,20 +2165,27 @@ authors:
     - `w3m`
     - `Watcom-1.0`
     - `Widget-Workshop`
+    - `WordNet`
     - `Wsuipa`
+    - `WTFNMFPL`
     - `WTFPL`
     - `wxWindows`
+    - `wwl`
     - `X11`
     - `X11-distribute-modifications-variant`
+    - `X11-no-permit-persons`
+    - `X11-swapped`
     - `Xdebug-1.03`
     - `Xerox`
     - `Xfig`
     - `XFree86-1.1`
     - `xinetd`
+    - `xkeyboard-config-Zinoviev`
     - `xlock`
     - `Xnet`
     - `xpp`
     - `XSkat`
+    - `xzoom`
     - `YPL-1.0`
     - `YPL-1.1`
     - `Zed`
