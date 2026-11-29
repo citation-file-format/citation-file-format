@@ -1,8 +1,10 @@
 import re
+from copy import deepcopy
+
 import jsonschema
 import pytest
-from copy import deepcopy
 from ruamel.yaml import YAML
+
 from tests.helpers.get_project_root import get_project_root
 
 
@@ -88,13 +90,13 @@ def test(snippet: str, cff_required, schema):
     cff_loaded = yaml.load(snippet)
     cff_updated = deepcopy(cff_loaded)
 
-    if "preferred-citation" in cff_updated.keys():
+    if "preferred-citation" in cff_updated:
         preferred_citation = cff_updated.get("preferred-citation")
         r = deepcopy(cff_required["reference"])
         r.update(preferred_citation)
         cff_updated["preferred-citation"] = r
 
-    if "references" in cff_updated.keys():
+    if "references" in cff_updated:
         references = cff_updated.get("references", [])
         for i, reference in enumerate(references):
             r = deepcopy(cff_required["reference"])

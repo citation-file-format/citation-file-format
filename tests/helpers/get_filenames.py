@@ -1,5 +1,7 @@
 from itertools import chain
+
 import pytest
+
 from tests.helpers.get_project_root import get_project_root
 
 
