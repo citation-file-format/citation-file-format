@@ -94,5 +94,79 @@ See [How to submit an issue](#how-to-submit-an-issue).
 
 - **These guidelines do not address aspect XYZ! What should I do now?**
 
-Please [submit an issue](https://github.com/citation-file-format/citation-file-format/issues/new/choose), 
+Please [submit an issue](https://github.com/citation-file-format/citation-file-format/issues/new/choose),
 asking for clarification and addition to the guidelines.
+
+- **How will new versions be released?**
+
+New versions of the Citation File Format schema will be released following a specific workflow,
+where release candidates are first reviewed by the Steering Committee,
+an alpha version is provided to downstream tool and service projects for review and feedback,
+and a public beta version is released for user feedback,
+before the final version is released.
+
+```mermaid
+swimlane-beta TD
+
+  subgraph devs [Schema maintainers]
+    42:::hidden;
+    developa(("`**Prepare .alpha version**`"))
+    developb([Prepare .beta version])
+    developf([Prepare release])
+  end
+
+  subgraph sc [Steering Committee]
+    review([Review .alpha version release candidates])
+    approval{"Approved?"}
+  end
+
+  subgraph alpha ["Alpha release"]
+    ALPHA["Alpha release"]
+    ALPHABUGS{"Critical bugs?"}
+  end
+
+  subgraph services [Downstream services]
+    adaptinteg([Adapt integrations])
+  end
+
+  subgraph tools [Tool developers]
+    adaptimpl([Adapt implementation])
+  end
+
+  subgraph beta ["Beta release"]
+    BETA["Beta release"]
+    BETABUGS{"Critical bugs?"}
+  end
+
+  subgraph users ["Users (selected, PR)"]
+    betatest([Test .beta version])
+  end
+
+  subgraph final ["Final release"]
+    FINAL(("Final release"))
+  end
+
+  developa --> review --> approval
+  approval -->|Yes| ALPHA
+  approval -->|No| developa
+  ALPHA --> adaptinteg --> ALPHABUGS
+  ALPHA --> adaptimpl --> ALPHABUGS
+  ALPHABUGS -->|Yes| developa
+  ALPHABUGS -->|No| developb
+  developb --> BETA --> betatest --> BETABUGS
+  BETABUGS -->|Yes| developb
+  BETABUGS -->|No| developf --> FINAL
+  FINAL -.->|Iterate| developa
+
+style devs fill:#ffffff,stroke:#000000,stroke-width:1px
+style developa fill:#dceedc,stroke:#000000,stroke-width:1px
+style sc fill:#ffffff,stroke:#000000,stroke-width:1px
+style services fill:#ffffff,stroke:#000000,stroke-width:1px
+style tools fill:#ffffff,stroke:#000000,stroke-width:1px
+style users fill:#ffffff,stroke:#000000,stroke-width:1px
+style alpha fill:#f2f2f2,stroke:#000000,stroke-width:1p
+style beta fill:#f2f2f2,stroke:#000000,stroke-width:1p
+style final fill:#f2f2f2,stroke:#000000,stroke-width:1p,margin-bottom:2em
+
+classDef hidden display: none;
+```
