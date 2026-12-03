@@ -100,7 +100,7 @@ asking for clarification and addition to the guidelines.
 - **How will new versions be released?**
 
 New versions of the Citation File Format schema will be released following a specific workflow,
-where release candidates are first reviewed by the Steering Committee,
+where release candidates are first reviewed by the [Steering Committee](https://github.com/citation-file-format/governance/blob/main/GOVERNANCE.md),
 an alpha version is provided to downstream tool and service projects for review and feedback,
 and a public beta version is released for user feedback,
 before the final version is released.
