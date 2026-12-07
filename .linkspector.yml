@@ -3,6 +3,11 @@ dirs:
 
 useGitIgnore: true
 
+aliveStatusCodes:
+  - 200
+  - 204
+  - 403
+
 ignorePatterns:
   - pattern: "^http://localhost"
   - pattern: "^https://localhost"
