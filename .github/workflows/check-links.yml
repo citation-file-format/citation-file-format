@@ -1,4 +1,4 @@
-name: links
+name: "links-checking"
 
 on:
   workflow_dispatch:
