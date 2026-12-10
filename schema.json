@@ -398,6 +398,15 @@
             "$ref": "#/$defs/strictish-string",
             "description": "A fax number."
         },
+        "funding": {
+            "description": "Information for a funding award.",
+            "type": "object",
+            "properties": {
+                "funder": {  "$ref": "#/$defs/funder" },
+                "award": { "$ref": "#/$defs/award" }
+            },
+            "required": [  "funder", "award" ]
+        },
         "identifier": {
             "description": "An identifier for a work.",
             "oneOf": [
