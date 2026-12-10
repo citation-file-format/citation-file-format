@@ -2160,6 +2160,15 @@
         "doi": {
             "$ref": "#/$defs/doi"
         },
+        "funding": {
+            "description": "Funding information for the software or dataset.",
+            "type": "array",
+            "items": {
+                "$ref": "#/$defs/funding"
+            },
+            "minItems": 1,
+            "uniqueItems": true
+        },
         "identifiers": {
             "description": "The identifiers of the software or dataset.",
             "items": {
