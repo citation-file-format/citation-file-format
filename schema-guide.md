@@ -128,6 +128,7 @@ This section describes the valid keys in a `CITATION.cff` file.
 - [`contact`](#contact) (object)
 - [`date-released`](#date-released)
 - [`doi`](#doi)
+- [`funding`](#funding)
 - [`identifiers`](#identifiers) (array of objects)
 - [`keywords`](#keywords)
 - [`license`](#license)
@@ -264,6 +265,52 @@ that case, `doi` can be used as shorthand for something like:<br><br>
     ```
     ```yaml
     doi: "10.5281/zenodo.4813122"
+    ```
+
+### `funding`
+
+- **type**: Array of [`$defs.funding`](#defsfunding) objects.
+- **required**: `false`
+- **description**: Funding information for the software or dataset.
+- **usage**:<br><br>
+    ```yaml
+    funding:
+      - funder:
+          name: Deutsche Forschungsgemeinschaft (DFG)
+          ror: https://ror.org/018mejw64
+        award:
+          title: Implementing software for research
+          number: "1234567890"
+          doi: 10.12345/1234567890
+    ```
+
+    ```yaml
+    funding:
+      - funder:
+          name: Deutsche Forschungsgemeinschaft (DFG)
+          doi: 10.13039/501100001659
+        award:
+          title: Implementing software for research
+          number: "1234567890"
+          url: https://gepris.dfg.de/project/1234567890
+    ```
+
+    ```yaml
+    funding:
+      - funder:
+          name: Deutsche Forschungsgemeinschaft (DFG)
+          ror: https://ror.org/018mejw64
+        award:
+          title: Implementing software for research
+          number: "1234567890"
+          doi: 10.12345/1234567890
+      - funder:
+          name: Philanthropic Research Funder
+          ror: https://ror.org/011aabb22
+        award:
+          title: Making research software accessible
+          number: "PRFG12345"
+          url: https://grants.philanthropic-research-funder.org/PRFG12345
     ```
 
 ### `identifiers`
