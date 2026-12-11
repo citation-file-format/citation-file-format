@@ -2097,7 +2097,7 @@
     "$id": "https://citation-file-format.github.io/1.3.0/schema.json",
     "$schema": "https://json-schema.org/draft/2019-09/schema",
     "additionalProperties": false,
-    "description": "A file with citation metadata for software or datasets.",
+    "description": "A file with citation metadata for software or datasets. Descriptions may include recommendations for software citation metadata providers. 'Recommended' indicates that a value should be provided whenever available; 'preferred over' indicates a preference between alternatives; 'if <property> unavailable' indicates a conditional recommendation.",
     "properties": {
         "abstract": {
             "$ref": "#/$defs/strictish-string",
