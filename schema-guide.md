@@ -1323,7 +1323,7 @@ authors:
 - **type**: - **type**: `object` with the following keys:
     - [`award`](#defsaward)
     - [`funder`](#defsfunder)
-- **required**: N/A
+- **required**: `award`, `funder`
 - **description**: Funding information.
 - **usage**: see [`funding`](#funding)
 
