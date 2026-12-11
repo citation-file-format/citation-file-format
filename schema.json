@@ -451,7 +451,7 @@
                 { "required": [ "doi" ] },
                 { "required": [ "name" ] }
             ]
-        }
+        },
         "funding": {
             "description": "Funding awarded to the software or dataset.",
             "type": "object",
