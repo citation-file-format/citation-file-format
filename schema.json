@@ -52,7 +52,7 @@
                     ]
                 }
             ],
-            "description": "A funding award for the software or dataset.",
+            "description": "A funding award.",
             "properties": {
                 "doi": {
                     "$ref": "#/$defs/doi",
@@ -457,7 +457,7 @@
                     ]
                 }
             ],
-            "description": "A funder of the software or dataset.",
+            "description": "A funder.",
             "properties": {
                 "doi": {
                     "$ref": "#/$defs/doi",
