@@ -404,15 +404,15 @@
             "properties": {
                 "name": {
                     "$ref": "#/$defs/strictish-string",
-                    "description": "Recommended."
+                    "description": "The name of the funder. Recommended."
                 },
                 "ror": {
                     "$ref": "#/$defs/ror",
-                    "description": "Recommended; preferred over 'doi'."
+                    "description": "The Research Organization Registry identifier for the funder. Recommended; preferred over 'doi'."
                 },
                 "doi": {
                     "$ref": "#/$defs/doi",
-                    "description": "Recommended if 'ror' unavailable."
+                    "description": "The CrossRef Open Funder Registry DOI for the funder. Recommended if 'ror' unavailable."
                 }
             },
             "minProperties": 1,
