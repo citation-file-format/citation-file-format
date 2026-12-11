@@ -458,7 +458,6 @@
                 }
             ],
             "description": "A funder of the software or dataset.",
-            "minProperties": 1,
             "properties": {
                 "doi": {
                     "$ref": "#/$defs/doi",
