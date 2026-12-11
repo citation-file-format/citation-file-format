@@ -56,7 +56,7 @@
             "properties": {
                 "doi": {
                     "$ref": "#/$defs/doi",
-                    "description": "The CrossRef Open Funder Registry or DataCite DOI for the award. Recommended."
+                    "description": "The DOI for the award. Recommended."
                 },
                 "number": {
                     "$ref": "#/$defs/strictish-string",
