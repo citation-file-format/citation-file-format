@@ -33,6 +33,35 @@
             "$ref": "#/$defs/strictish-string",
             "description": "An alias."
         },
+        "award": {
+            "type": "object",
+            "description": "A funding award for the software or dataset.",
+            "properties": {
+                "number": {
+                    "$ref": "#/$defs/strictish-string",
+                    "description": "The award number. Recommended."
+                },
+                "title": {
+                    "$ref": "#/$defs/strictish-string",
+                    "description": "The title or name of the project that has been awarded the award. Recommended."
+                },
+                "doi": {
+                    "$ref": "#/$defs/doi",
+                    "description": "The CrossRef Open Funder Registry or DataCite DOI for the award. Recommended."
+
+                },
+                "url": {
+                    "$ref": "#/$defs/url",
+                    "description": "A URL resolving to the primary resource for the award, e.g., an entry in the funder's award database, or the awarded project's homepage."
+                }
+            },
+            "additionalProperties": false,
+            "anyOf": [
+                { "required": [ "doi" ] },
+                { "required": [ "number" ] },
+                { "required": [ "title" ] }
+            ]
+        },
         "city": {
             "$ref": "#/$defs/strictish-string",
             "description": "A city"
