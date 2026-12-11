@@ -644,7 +644,7 @@ authors:
 
 ### `$defs.award`
 
-- **type**: - **type**: `object` with the following keys:
+- **type**: `object` with the following keys:
     - [`title`](#defsstrictish-string) - The title of the award. Recommended.
     - [`number`](#defsstrictish-string) - The award number. Recommended.
     - [`doi`](#defsdoi) - The DOI for the award. Recommended.
@@ -1310,7 +1310,7 @@ authors:
 
 ### `$defs.funder`
 
-- **type**: - **type**: `object` with the following keys:
+- **type**: `object` with the following keys:
     - [`name`](#defsstrictish-string) - The name of the funder. Recommended.
     - [`doi`](#defsdoi) - The CrossRef Open Funder Registry DOI for the funder. Recommended if 'ror' unavailable.
     - [`ror`](#defsror) - The funder's Research Organization Registry identifier
@@ -1320,7 +1320,7 @@ authors:
 
 ### `$defs.funding`
 
-- **type**: - **type**: `object` with the following keys:
+- **type**: `object` with the following keys:
     - [`award`](#defsaward)
     - [`funder`](#defsfunder)
 - **required**: `award`, `funder`
