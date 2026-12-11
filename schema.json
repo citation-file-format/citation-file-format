@@ -398,6 +398,31 @@
             "$ref": "#/$defs/strictish-string",
             "description": "A fax number."
         },
+        "funder": {
+            "description": "A funder of the software or dataset.",
+            "type": "object",
+            "properties": {
+                "name": {
+                    "$ref": "#/$defs/strictish-string",
+                    "description": "Recommended."
+                },
+                "ror": {
+                    "$ref": "#/$defs/ror",
+                    "description": "Recommended; preferred over 'doi'."
+                },
+                "doi": {
+                    "$ref": "#/$defs/doi",
+                    "description": "Recommended if 'ror' unavailable."
+                }
+            },
+            "minProperties": 1,
+            "additionalProperties": false,
+            "anyOf": [
+                { "required": [ "ror" ] },
+                { "required": [ "doi" ] },
+                { "required": [ "name" ] }
+            ]
+        }
         "funding": {
             "description": "Funding awarded to the software or dataset.",
             "type": "object",
