@@ -399,7 +399,7 @@
             "description": "A fax number."
         },
         "funding": {
-            "description": "Information for a funding award.",
+            "description": "Funding awarded to the software or dataset.",
             "type": "object",
             "properties": {
                 "funder": {  "$ref": "#/$defs/funder" },
