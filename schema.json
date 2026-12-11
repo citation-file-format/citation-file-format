@@ -476,7 +476,7 @@
             "type": "object"
         },
         "funding": {
-            "description": "Funding awarded to the software or dataset.",
+            "description": "Funding information.",
             "properties": {
                 "award": {
                     "$ref": "#/$defs/award"
