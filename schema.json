@@ -34,9 +34,30 @@
             "description": "An alias."
         },
         "award": {
-            "type": "object",
+            "additionalProperties": false,
+            "anyOf": [
+                {
+                    "required": [
+                        "doi"
+                    ]
+                },
+                {
+                    "required": [
+                        "number"
+                    ]
+                },
+                {
+                    "required": [
+                        "title"
+                    ]
+                }
+            ],
             "description": "A funding award for the software or dataset.",
             "properties": {
+                "doi": {
+                    "$ref": "#/$defs/doi",
+                    "description": "The CrossRef Open Funder Registry or DataCite DOI for the award. Recommended."
+                },
                 "number": {
                     "$ref": "#/$defs/strictish-string",
                     "description": "The award number. Recommended."
@@ -45,22 +66,12 @@
                     "$ref": "#/$defs/strictish-string",
                     "description": "The title or name of the project that has been awarded the award. Recommended."
                 },
-                "doi": {
-                    "$ref": "#/$defs/doi",
-                    "description": "The CrossRef Open Funder Registry or DataCite DOI for the award. Recommended."
-
-                },
                 "url": {
                     "$ref": "#/$defs/url",
                     "description": "A URL resolving to the primary resource for the award, e.g., an entry in the funder's award database, or the awarded project's homepage."
                 }
             },
-            "additionalProperties": false,
-            "anyOf": [
-                { "required": [ "doi" ] },
-                { "required": [ "number" ] },
-                { "required": [ "title" ] }
-            ]
+            "type": "object"
         },
         "city": {
             "$ref": "#/$defs/strictish-string",
@@ -428,9 +439,31 @@
             "description": "A fax number."
         },
         "funder": {
+            "additionalProperties": false,
+            "anyOf": [
+                {
+                    "required": [
+                        "ror"
+                    ]
+                },
+                {
+                    "required": [
+                        "doi"
+                    ]
+                },
+                {
+                    "required": [
+                        "name"
+                    ]
+                }
+            ],
             "description": "A funder of the software or dataset.",
-            "type": "object",
+            "minProperties": 1,
             "properties": {
+                "doi": {
+                    "$ref": "#/$defs/doi",
+                    "description": "The CrossRef Open Funder Registry DOI for the funder. Recommended if 'ror' unavailable."
+                },
                 "name": {
                     "$ref": "#/$defs/strictish-string",
                     "description": "The name of the funder. Recommended."
@@ -438,28 +471,25 @@
                 "ror": {
                     "$ref": "#/$defs/ror",
                     "description": "The Research Organization Registry identifier for the funder. Recommended; preferred over 'doi'."
-                },
-                "doi": {
-                    "$ref": "#/$defs/doi",
-                    "description": "The CrossRef Open Funder Registry DOI for the funder. Recommended if 'ror' unavailable."
                 }
             },
-            "minProperties": 1,
-            "additionalProperties": false,
-            "anyOf": [
-                { "required": [ "ror" ] },
-                { "required": [ "doi" ] },
-                { "required": [ "name" ] }
-            ]
+            "type": "object"
         },
         "funding": {
             "description": "Funding awarded to the software or dataset.",
-            "type": "object",
             "properties": {
-                "funder": {  "$ref": "#/$defs/funder" },
-                "award": { "$ref": "#/$defs/award" }
+                "award": {
+                    "$ref": "#/$defs/award"
+                },
+                "funder": {
+                    "$ref": "#/$defs/funder"
+                }
             },
-            "required": [  "funder", "award" ]
+            "required": [
+                "funder",
+                "award"
+            ],
+            "type": "object"
         },
         "identifier": {
             "description": "An identifier for a work.",
@@ -2225,11 +2255,11 @@
         },
         "funding": {
             "description": "Funding information for the software or dataset. Recommended.",
-            "type": "array",
             "items": {
                 "$ref": "#/$defs/funding"
             },
             "minItems": 1,
+            "type": "array",
             "uniqueItems": true
         },
         "identifiers": {
