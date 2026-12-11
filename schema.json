@@ -64,7 +64,7 @@
                 },
                 "title": {
                     "$ref": "#/$defs/strictish-string",
-                    "description": "The title or name of the project that has been awarded the award. Recommended."
+                    "description": "The title of the award. Recommended."
                 },
                 "url": {
                     "$ref": "#/$defs/url",
