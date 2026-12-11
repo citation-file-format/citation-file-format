@@ -1297,6 +1297,15 @@ authors:
         given-names: Stephan
     ```
 
+### `$defs.funding`
+
+- **type**: - **type**: `object` with the following keys:
+    - [`award`](#defsaward)
+    - [`funder`](#defsfunder)
+- **required**: N/A
+- **description**: Funding information.
+- **usage**: see [`funding`](#funding)
+
 ### `$defs.identifier`
 
 - **type**: One of the following `object` types (click to expand/collapse):<br><br>
