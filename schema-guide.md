@@ -642,6 +642,17 @@ authors:
         alias: "RSP"
     ```
 
+### `$defs.award`
+
+- **type**: - **type**: `object` with the following keys:
+    - [`title`](#defsstrictish-string) - The title of the award. Recommended.
+    - [`number`](#defsstrictish-string) - The award number. Recommended.
+    - [`doi`](#defsdoi) - The DOI for the award. Recommended.
+    - [`url`](#defsurl) - A URL resolving to the primary resource for the award, e.g., an entry in the funder's award database, or the awarded project's homepage.
+- **required**: One of `doi`, `number`, `title`
+- **description**: A funding award.
+- **usage**: see [`funding`](#funding)
+
 ### `$defs.city`
 
 - **type**: [strictish string](#defsstrictish-string)
@@ -1296,6 +1307,16 @@ authors:
         fax: +12-3456-7890
         given-names: Stephan
     ```
+
+### `$defs.funder`
+
+- **type**: - **type**: `object` with the following keys:
+    - [`name`](#defsstrictish-string) - The name of the funder. Recommended.
+    - [`doi`](#defsdoi) - The CrossRef Open Funder Registry DOI for the funder. Recommended if 'ror' unavailable.
+    - [`ror`](#defsror) - The funder's Research Organization Registry identifier
+- **required**: One of `ror`, `doi`, `name`
+- **description**: A funder.
+- **usage**: see [`funding`](#funding)
 
 ### `$defs.funding`
 
