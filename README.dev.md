@@ -63,3 +63,21 @@ The following is a non-exhaustive todo list when preparing a new release of the 
 3. Verify that the tests pass on a fresh download & venv & install & pytest
 4. Manually trigger the link checker
 5. Manually trigger other workflows if relevant
+
+## Schema documentation
+
+### Field usage documentation
+
+Field usage is documented in the schema itself, in `description`, using the following keywords.
+
+- `Recommended.`: should be provided whenever available
+- `Recommended; preferred over <property>.`: recommended with a relative preference.
+- `Recommended if <property> unavailable.`: conditional recommendation.
+
+*Requiredness* is only documented by includion in `required`.
+
+### Where to document what?
+
+1. `<property>.description`: Field usage recommendation. No reason for recommendation is given.
+2. `<definition>.descriptioon`: General semantic definition of the object.
+3. Nested `<property>.description`: Field usage recommendation. No reason for recommendation is given.

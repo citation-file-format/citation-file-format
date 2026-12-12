@@ -1,0 +1,587 @@
+authors:
+  - name: The author name
+cff-version: "1.3.0"
+funding:
+  - funder:
+      name: Funder
+    award:
+      number: "1234"
+  - funder:
+      name: Funder
+    award:
+      title: Award
+  - funder:
+      name: Funder
+    award:
+      doi: 10.12345/award
+  - funder:
+      name: Funder
+    award:
+      number: "1234"
+      title: Award
+  - funder:
+      name: Funder
+    award:
+      number: "1234"
+      doi: 10.12345/award
+  - funder:
+      name: Funder
+    award:
+      number: "1234"
+      url: https://example.com
+  - funder:
+      name: Funder
+    award:
+      title: Award
+      doi: 10.12345/award
+  - funder:
+      name: Funder
+    award:
+      title: Award
+      url: https://example.com
+  - funder:
+      name: Funder
+    award:
+      doi: 10.12345/award
+      url: https://example.com
+  - funder:
+      name: Funder
+    award:
+      number: "1234"
+      title: Award
+      doi: 10.12345/award
+  - funder:
+      name: Funder
+    award:
+      number: "1234"
+      title: Award
+      url: https://example.com
+  - funder:
+      name: Funder
+    award:
+      number: "1234"
+      doi: 10.12345/award
+      url: https://example.com
+  - funder:
+      name: Funder
+    award:
+      title: Award
+      doi: 10.12345/award
+      url: https://example.com
+  - funder:
+      name: Funder
+    award:
+      number: "1234"
+      title: Award
+      doi: 10.12345/award
+      url: https://example.com
+  - funder:
+      ror: https://ror.org/0abcd1234
+    award:
+      number: "1234"
+  - funder:
+      ror: https://ror.org/0abcd1234
+    award:
+      title: Award
+  - funder:
+      ror: https://ror.org/0abcd1234
+    award:
+      doi: 10.12345/award
+  - funder:
+      ror: https://ror.org/0abcd1234
+    award:
+      number: "1234"
+      title: Award
+  - funder:
+      ror: https://ror.org/0abcd1234
+    award:
+      number: "1234"
+      doi: 10.12345/award
+  - funder:
+      ror: https://ror.org/0abcd1234
+    award:
+      number: "1234"
+      url: https://example.com
+  - funder:
+      ror: https://ror.org/0abcd1234
+    award:
+      title: Award
+      doi: 10.12345/award
+  - funder:
+      ror: https://ror.org/0abcd1234
+    award:
+      title: Award
+      url: https://example.com
+  - funder:
+      ror: https://ror.org/0abcd1234
+    award:
+      doi: 10.12345/award
+      url: https://example.com
+  - funder:
+      ror: https://ror.org/0abcd1234
+    award:
+      number: "1234"
+      title: Award
+      doi: 10.12345/award
+  - funder:
+      ror: https://ror.org/0abcd1234
+    award:
+      number: "1234"
+      title: Award
+      url: https://example.com
+  - funder:
+      ror: https://ror.org/0abcd1234
+    award:
+      number: "1234"
+      doi: 10.12345/award
+      url: https://example.com
+  - funder:
+      ror: https://ror.org/0abcd1234
+    award:
+      title: Award
+      doi: 10.12345/award
+      url: https://example.com
+  - funder:
+      ror: https://ror.org/0abcd1234
+    award:
+      number: "1234"
+      title: Award
+      doi: 10.12345/award
+      url: https://example.com
+  - funder:
+      doi: 10.12345/funder
+    award:
+      number: "1234"
+  - funder:
+      doi: 10.12345/funder
+    award:
+      title: Award
+  - funder:
+      doi: 10.12345/funder
+    award:
+      doi: 10.12345/award
+  - funder:
+      doi: 10.12345/funder
+    award:
+      number: "1234"
+      title: Award
+  - funder:
+      doi: 10.12345/funder
+    award:
+      number: "1234"
+      doi: 10.12345/award
+  - funder:
+      doi: 10.12345/funder
+    award:
+      number: "1234"
+      url: https://example.com
+  - funder:
+      doi: 10.12345/funder
+    award:
+      title: Award
+      doi: 10.12345/award
+  - funder:
+      doi: 10.12345/funder
+    award:
+      title: Award
+      url: https://example.com
+  - funder:
+      doi: 10.12345/funder
+    award:
+      doi: 10.12345/award
+      url: https://example.com
+  - funder:
+      doi: 10.12345/funder
+    award:
+      number: "1234"
+      title: Award
+      doi: 10.12345/award
+  - funder:
+      doi: 10.12345/funder
+    award:
+      number: "1234"
+      title: Award
+      url: https://example.com
+  - funder:
+      doi: 10.12345/funder
+    award:
+      number: "1234"
+      doi: 10.12345/award
+      url: https://example.com
+  - funder:
+      doi: 10.12345/funder
+    award:
+      title: Award
+      doi: 10.12345/award
+      url: https://example.com
+  - funder:
+      doi: 10.12345/funder
+    award:
+      number: "1234"
+      title: Award
+      doi: 10.12345/award
+      url: https://example.com
+  - funder:
+      name: Funder
+      ror: https://ror.org/0abcd1234
+    award:
+      number: "1234"
+  - funder:
+      name: Funder
+      ror: https://ror.org/0abcd1234
+    award:
+      title: Award
+  - funder:
+      name: Funder
+      ror: https://ror.org/0abcd1234
+    award:
+      doi: 10.12345/award
+  - funder:
+      name: Funder
+      ror: https://ror.org/0abcd1234
+    award:
+      number: "1234"
+      title: Award
+  - funder:
+      name: Funder
+      ror: https://ror.org/0abcd1234
+    award:
+      number: "1234"
+      doi: 10.12345/award
+  - funder:
+      name: Funder
+      ror: https://ror.org/0abcd1234
+    award:
+      number: "1234"
+      url: https://example.com
+  - funder:
+      name: Funder
+      ror: https://ror.org/0abcd1234
+    award:
+      title: Award
+      doi: 10.12345/award
+  - funder:
+      name: Funder
+      ror: https://ror.org/0abcd1234
+    award:
+      title: Award
+      url: https://example.com
+  - funder:
+      name: Funder
+      ror: https://ror.org/0abcd1234
+    award:
+      doi: 10.12345/award
+      url: https://example.com
+  - funder:
+      name: Funder
+      ror: https://ror.org/0abcd1234
+    award:
+      number: "1234"
+      title: Award
+      doi: 10.12345/award
+  - funder:
+      name: Funder
+      ror: https://ror.org/0abcd1234
+    award:
+      number: "1234"
+      title: Award
+      url: https://example.com
+  - funder:
+      name: Funder
+      ror: https://ror.org/0abcd1234
+    award:
+      number: "1234"
+      doi: 10.12345/award
+      url: https://example.com
+  - funder:
+      name: Funder
+      ror: https://ror.org/0abcd1234
+    award:
+      title: Award
+      doi: 10.12345/award
+      url: https://example.com
+  - funder:
+      name: Funder
+      ror: https://ror.org/0abcd1234
+    award:
+      number: "1234"
+      title: Award
+      doi: 10.12345/award
+      url: https://example.com
+  - funder:
+      name: Funder
+      doi: 10.12345/funder
+    award:
+      number: "1234"
+  - funder:
+      name: Funder
+      doi: 10.12345/funder
+    award:
+      title: Award
+  - funder:
+      name: Funder
+      doi: 10.12345/funder
+    award:
+      doi: 10.12345/award
+  - funder:
+      name: Funder
+      doi: 10.12345/funder
+    award:
+      number: "1234"
+      title: Award
+  - funder:
+      name: Funder
+      doi: 10.12345/funder
+    award:
+      number: "1234"
+      doi: 10.12345/award
+  - funder:
+      name: Funder
+      doi: 10.12345/funder
+    award:
+      number: "1234"
+      url: https://example.com
+  - funder:
+      name: Funder
+      doi: 10.12345/funder
+    award:
+      title: Award
+      doi: 10.12345/award
+  - funder:
+      name: Funder
+      doi: 10.12345/funder
+    award:
+      title: Award
+      url: https://example.com
+  - funder:
+      name: Funder
+      doi: 10.12345/funder
+    award:
+      doi: 10.12345/award
+      url: https://example.com
+  - funder:
+      name: Funder
+      doi: 10.12345/funder
+    award:
+      number: "1234"
+      title: Award
+      doi: 10.12345/award
+  - funder:
+      name: Funder
+      doi: 10.12345/funder
+    award:
+      number: "1234"
+      title: Award
+      url: https://example.com
+  - funder:
+      name: Funder
+      doi: 10.12345/funder
+    award:
+      number: "1234"
+      doi: 10.12345/award
+      url: https://example.com
+  - funder:
+      name: Funder
+      doi: 10.12345/funder
+    award:
+      title: Award
+      doi: 10.12345/award
+      url: https://example.com
+  - funder:
+      name: Funder
+      doi: 10.12345/funder
+    award:
+      number: "1234"
+      title: Award
+      doi: 10.12345/award
+      url: https://example.com
+  - funder:
+      ror: https://ror.org/0abcd1234
+      doi: 10.12345/funder
+    award:
+      number: "1234"
+  - funder:
+      ror: https://ror.org/0abcd1234
+      doi: 10.12345/funder
+    award:
+      title: Award
+  - funder:
+      ror: https://ror.org/0abcd1234
+      doi: 10.12345/funder
+    award:
+      doi: 10.12345/award
+  - funder:
+      ror: https://ror.org/0abcd1234
+      doi: 10.12345/funder
+    award:
+      number: "1234"
+      title: Award
+  - funder:
+      ror: https://ror.org/0abcd1234
+      doi: 10.12345/funder
+    award:
+      number: "1234"
+      doi: 10.12345/award
+  - funder:
+      ror: https://ror.org/0abcd1234
+      doi: 10.12345/funder
+    award:
+      number: "1234"
+      url: https://example.com
+  - funder:
+      ror: https://ror.org/0abcd1234
+      doi: 10.12345/funder
+    award:
+      title: Award
+      doi: 10.12345/award
+  - funder:
+      ror: https://ror.org/0abcd1234
+      doi: 10.12345/funder
+    award:
+      title: Award
+      url: https://example.com
+  - funder:
+      ror: https://ror.org/0abcd1234
+      doi: 10.12345/funder
+    award:
+      doi: 10.12345/award
+      url: https://example.com
+  - funder:
+      ror: https://ror.org/0abcd1234
+      doi: 10.12345/funder
+    award:
+      number: "1234"
+      title: Award
+      doi: 10.12345/award
+  - funder:
+      ror: https://ror.org/0abcd1234
+      doi: 10.12345/funder
+    award:
+      number: "1234"
+      title: Award
+      url: https://example.com
+  - funder:
+      ror: https://ror.org/0abcd1234
+      doi: 10.12345/funder
+    award:
+      number: "1234"
+      doi: 10.12345/award
+      url: https://example.com
+  - funder:
+      ror: https://ror.org/0abcd1234
+      doi: 10.12345/funder
+    award:
+      title: Award
+      doi: 10.12345/award
+      url: https://example.com
+  - funder:
+      ror: https://ror.org/0abcd1234
+      doi: 10.12345/funder
+    award:
+      number: "1234"
+      title: Award
+      doi: 10.12345/award
+      url: https://example.com
+  - funder:
+      name: Funder
+      ror: https://ror.org/0abcd1234
+      doi: 10.12345/funder
+    award:
+      number: "1234"
+  - funder:
+      name: Funder
+      ror: https://ror.org/0abcd1234
+      doi: 10.12345/funder
+    award:
+      title: Award
+  - funder:
+      name: Funder
+      ror: https://ror.org/0abcd1234
+      doi: 10.12345/funder
+    award:
+      doi: 10.12345/award
+  - funder:
+      name: Funder
+      ror: https://ror.org/0abcd1234
+      doi: 10.12345/funder
+    award:
+      number: "1234"
+      title: Award
+  - funder:
+      name: Funder
+      ror: https://ror.org/0abcd1234
+      doi: 10.12345/funder
+    award:
+      number: "1234"
+      doi: 10.12345/award
+  - funder:
+      name: Funder
+      ror: https://ror.org/0abcd1234
+      doi: 10.12345/funder
+    award:
+      number: "1234"
+      url: https://example.com
+  - funder:
+      name: Funder
+      ror: https://ror.org/0abcd1234
+      doi: 10.12345/funder
+    award:
+      title: Award
+      doi: 10.12345/award
+  - funder:
+      name: Funder
+      ror: https://ror.org/0abcd1234
+      doi: 10.12345/funder
+    award:
+      title: Award
+      url: https://example.com
+  - funder:
+      name: Funder
+      ror: https://ror.org/0abcd1234
+      doi: 10.12345/funder
+    award:
+      doi: 10.12345/award
+      url: https://example.com
+  - funder:
+      name: Funder
+      ror: https://ror.org/0abcd1234
+      doi: 10.12345/funder
+    award:
+      number: "1234"
+      title: Award
+      doi: 10.12345/award
+  - funder:
+      name: Funder
+      ror: https://ror.org/0abcd1234
+      doi: 10.12345/funder
+    award:
+      number: "1234"
+      title: Award
+      url: https://example.com
+  - funder:
+      name: Funder
+      ror: https://ror.org/0abcd1234
+      doi: 10.12345/funder
+    award:
+      number: "1234"
+      doi: 10.12345/award
+      url: https://example.com
+  - funder:
+      name: Funder
+      ror: https://ror.org/0abcd1234
+      doi: 10.12345/funder
+    award:
+      title: Award
+      doi: 10.12345/award
+      url: https://example.com
+  - funder:
+      name: Funder
+      ror: https://ror.org/0abcd1234
+      doi: 10.12345/funder
+    award:
+      number: "1234"
+      title: Award
+      doi: 10.12345/award
+      url: https://example.com
+message: The message
+title: The title
