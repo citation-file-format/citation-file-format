@@ -66,18 +66,29 @@ The following is a non-exhaustive todo list when preparing a new release of the 
 
 ## Schema documentation
 
-### Field usage documentation
+### Documentation of properties and usage recommendations
 
-Field usage is documented in the schema itself, in `description`, using the following keywords.
+Semantic descriptions of *properties* and usage recommendations are documented in the schema itself, in the `description` of the respective `properties` item.
+`#/**/properties/<property>/description` should document the property in relation to its parent object or the root object to make the documentation context-specific.
+Usually, a definite article and reference to the respective ancestor object ("The ... of the ...") will be used.
+
+Semantic descriptions of *definitions* are documented in the definition's `description`.
+`#/$defs/<definition>/description` should document the defined type generically to keep the definition re-usable and its documentation independent of its actual usage.
+Usually, an indefinite article ("A ...") will be used.
+
+E.g.,:
+
+- `#/properties/foo/description`: `The 'foo' of the software or dataset.`  (if `foo` is a required property, or not specifically recommended)
+- `#/$defs/foo/description`: `A 'foo'.`
+- `#/$defs/foo/properties/bar/description`: `The 'bar' of the 'foo'. Recommended.` (if `bar` is a recommended property of `foo`)
+- `#/$defs/bar/description`: `A 'bar'`
+- `#/$defs/foo/properties/baz/description`: `The 'baz' of the 'foo'.`
+- `#/$defs/baz/description`: `A 'baz'`
+
+The following key phrases are used:
 
 - `Recommended.`: should be provided whenever available
 - `Recommended; preferred over <property>.`: recommended with a relative preference.
 - `Recommended if <property> unavailable.`: conditional recommendation.
 
-*Requiredness* is only documented by includion in `required`.
-
-### Where to document what?
-
-1. `<property>.description`: Field usage recommendation. No reason for recommendation is given.
-2. `<definition>.descriptioon`: General semantic definition of the object.
-3. Nested `<property>.description`: Field usage recommendation. No reason for recommendation is given.
+*Requiredness* is only documented by inclusion in `required` in the schema itself.
