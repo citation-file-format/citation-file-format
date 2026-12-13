@@ -609,6 +609,7 @@ authors:
 
 - [`$defs.address`](#defsaddress)
 - [`$defs.alias`](#defsalias)
+- [`$defs.award`](#defsaward)
 - [`$defs.city`](#defscity)
 - [`$defs.commit`](#defscommit)
 - [`$defs.country`](#defscountry)
@@ -617,6 +618,8 @@ authors:
 - [`$defs.email`](#defsemail)
 - [`$defs.entity`](#defsentity) (object)
 - [`$defs.fax`](#defsfax)
+- [`$defs.funder`](#defsfunder)
+- [`$defs.funding`](#defsfunding)
 - [`$defs.identifier`](#defsidentifier) (object)
 - [`$defs.identifier-description`](#defsidentifier-description)
 - [`$defs.license`](#defslicense)
@@ -1328,7 +1331,7 @@ authors:
 - **type**: `object` with the following keys:
     - [`name`](#defsstrictish-string) - The name of the funder. Recommended.
     - [`doi`](#defsdoi) - The CrossRef Open Funder Registry DOI for the funder. Recommended if 'ror' unavailable.
-    - [`ror`](#defsror) - The funder's Research Organization Registry identifier
+    - [`ror`](#defsror) - The Research Organization Registry identifier for the funder. Recommended; preferred over 'doi'.
 - **required**: One of `ror`, `doi`, `name`
 - **description**: A funder.
 - **usage**: see [`funding`](#funding)
@@ -1336,8 +1339,8 @@ authors:
 ### `$defs.funding`
 
 - **type**: `object` with the following keys:
-    - [`award`](#defsaward)
-    - [`funder`](#defsfunder)
+    - [`award`](#defsaward) - The financial contribution or award provided as part of the funding. Recommended.
+    - [`funder`](#defsfunder) - The funder providing the funding.
 - **required**: `award`, `funder`
 - **description**: Funding information.
 - **usage**: see [`funding`](#funding)
