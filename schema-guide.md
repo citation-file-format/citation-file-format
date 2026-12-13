@@ -4393,7 +4393,7 @@ When there are multiple licenses, it is assumed their relationship is OR, not AN
 
 - **type**: `string` with pattern [`"^(\\S+)( \\S+)*$"`](https://regex101.com/r/SyW84W/1)
 - **required**: N/A
-- **description**: Nonempty string without any leading spaces, trailing spaces or double spaces.
+- **description**: Non-empty string without leading, trailing or consecutive spaces. Values consisting only of digits must be enclosed in quotation marks to be valid.
 - **usage**:<br><br>
     ```yaml
     abstract: This is the abstract. It can't have leading spaces, trailing spaces, or doubles spaces.

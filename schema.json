@@ -2140,7 +2140,7 @@
             "type": "string"
         },
         "strictish-string": {
-            "description": "String of length greater than 1 character, with a regular expression to avoid leading spaces, trailing spaces, or middle double spaces",
+            "description": "Non-empty string without leading, trailing or consecutive spaces. Values consisting only of digits must be enclosed in quotation marks to be valid.",
             "minLength": 1,
             "pattern": "^(\\S+)( \\S+)*$",
             "type": "string"
