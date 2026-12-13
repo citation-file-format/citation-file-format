@@ -488,7 +488,8 @@
                 "funder",
                 "award"
             ],
-            "type": "object"
+            "type": "object",
+            "additionalProperties": false
         },
         "identifier": {
             "description": "An identifier for a work.",
