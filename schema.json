@@ -2256,7 +2256,7 @@
             "$ref": "#/$defs/doi"
         },
         "funding": {
-            "description": "Funding information for the software or dataset. Recommended.",
+            "description": "Funding information for the software or dataset.",
             "items": {
                 "$ref": "#/$defs/funding"
             },

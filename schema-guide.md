@@ -313,6 +313,21 @@ that case, `doi` can be used as shorthand for something like:<br><br>
           url: https://grants.philanthropic-research-funder.org/PRFG12345
     ```
 
+    ```yaml
+    funding:
+      - funder:
+          name: de-RSE - Society for Research Software
+          ror: https://ror.org/007qpef44
+        award:
+          title: Joint de-RSE and CampusSource software award
+          number: "1234567890"
+      - funder:
+          name: CampusSource e.V.
+        award:
+          title: Joint de-RSE and CampusSource software award
+          number: "1234567890"
+    ```
+
 ### `identifiers`
 
 - **type**: Array of [`$defs.identifier`](#defsidentifier) objects.
