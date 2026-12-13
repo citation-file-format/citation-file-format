@@ -52,7 +52,7 @@
                     ]
                 }
             ],
-            "description": "A funding award.",
+            "description": "A financial contribution or award.",
             "properties": {
                 "doi": {
                     "$ref": "#/$defs/doi",
@@ -457,7 +457,7 @@
                     ]
                 }
             ],
-            "description": "A funder.",
+            "description": "An organization or individual providing funding.",
             "properties": {
                 "doi": {
                     "$ref": "#/$defs/doi",
@@ -478,15 +478,17 @@
             "description": "Funding information.",
             "properties": {
                 "award": {
-                    "$ref": "#/$defs/award"
+                    "$ref": "#/$defs/award",
+                    "description": "The financial contribution or award provided as part of the funding. Recommended."
+
                 },
                 "funder": {
-                    "$ref": "#/$defs/funder"
+                    "$ref": "#/$defs/funder",
+                    "description": "The funder providing the funding."
                 }
             },
             "required": [
-                "funder",
-                "award"
+                "funder"
             ],
             "type": "object",
             "additionalProperties": false
