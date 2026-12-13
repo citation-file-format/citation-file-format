@@ -475,12 +475,12 @@
             "type": "object"
         },
         "funding": {
+            "additionalProperties": false,
             "description": "Funding information.",
             "properties": {
                 "award": {
                     "$ref": "#/$defs/award",
                     "description": "The financial contribution or award provided as part of the funding. Recommended."
-
                 },
                 "funder": {
                     "$ref": "#/$defs/funder",
@@ -490,8 +490,7 @@
             "required": [
                 "funder"
             ],
-            "type": "object",
-            "additionalProperties": false
+            "type": "object"
         },
         "identifier": {
             "description": "An identifier for a work.",
