@@ -1,0 +1,11 @@
+authors:
+  - name: The author name
+cff-version: "1.3.0"
+funding:
+  - funder:
+      name: The funder name
+    award:
+      title: The award title
+    invalid-extra-property: true
+message: The message
+title: The title
