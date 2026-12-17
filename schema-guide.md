@@ -128,6 +128,7 @@ This section describes the valid keys in a `CITATION.cff` file.
 - [`contact`](#contact) (object)
 - [`date-released`](#date-released)
 - [`doi`](#doi)
+- [`funding`](#funding)
 - [`identifiers`](#identifiers) (array of objects)
 - [`keywords`](#keywords)
 - [`license`](#license)
@@ -264,6 +265,67 @@ that case, `doi` can be used as shorthand for something like:<br><br>
     ```
     ```yaml
     doi: "10.5281/zenodo.4813122"
+    ```
+
+### `funding`
+
+- **type**: Array of [`$defs.funding`](#defsfunding) objects.
+- **required**: `false`
+- **description**: Funding information for the software or dataset.
+- **usage**:<br><br>
+    ```yaml
+    funding:
+      - funder:
+          name: Deutsche Forschungsgemeinschaft (DFG)
+          ror: https://ror.org/018mejw64
+        award:
+          title: Implementing software for research
+          number: "1234567890"
+          doi: 10.12345/1234567890
+    ```
+
+    ```yaml
+    funding:
+      - funder:
+          name: Deutsche Forschungsgemeinschaft (DFG)
+          doi: 10.13039/501100001659
+        award:
+          title: Implementing software for research
+          number: "1234567890"
+          url: https://gepris.dfg.de/project/1234567890
+    ```
+
+    ```yaml
+    funding:
+      - funder:
+          name: Deutsche Forschungsgemeinschaft (DFG)
+          ror: https://ror.org/018mejw64
+        award:
+          title: Implementing software for research
+          number: "1234567890"
+          doi: 10.12345/1234567890
+      - funder:
+          name: Philanthropic Research Funder
+          ror: https://ror.org/011aabb22
+        award:
+          title: Making research software accessible
+          number: "PRFG12345"
+          url: https://grants.philanthropic-research-funder.org/PRFG12345
+    ```
+
+    ```yaml
+    funding:
+      - funder:
+          name: de-RSE - Society for Research Software
+          ror: https://ror.org/007qpef44
+        award:
+          title: Joint de-RSE and CampusSource software award
+          number: "1234567890"
+      - funder:
+          name: CampusSource e.V.
+        award:
+          title: Joint de-RSE and CampusSource software award
+          number: "1234567890"
     ```
 
 ### `identifiers`
@@ -547,6 +609,7 @@ authors:
 
 - [`$defs.address`](#defsaddress)
 - [`$defs.alias`](#defsalias)
+- [`$defs.award`](#defsaward)
 - [`$defs.city`](#defscity)
 - [`$defs.commit`](#defscommit)
 - [`$defs.country`](#defscountry)
@@ -555,6 +618,8 @@ authors:
 - [`$defs.email`](#defsemail)
 - [`$defs.entity`](#defsentity) (object)
 - [`$defs.fax`](#defsfax)
+- [`$defs.funder`](#defsfunder)
+- [`$defs.funding`](#defsfunding)
 - [`$defs.identifier`](#defsidentifier) (object)
 - [`$defs.identifier-description`](#defsidentifier-description)
 - [`$defs.license`](#defslicense)
@@ -594,6 +659,17 @@ authors:
       - name: "The Research Software Project"
         alias: "RSP"
     ```
+
+### `$defs.award`
+
+- **type**: `object` with the following keys:
+    - [`title`](#defsstrictish-string) - The title of the award. Recommended.
+    - [`number`](#defsstrictish-string) - The award number. Recommended.
+    - [`doi`](#defsdoi) - The DOI for the award. Recommended.
+    - [`url`](#defsurl) - A URL resolving to the primary resource for the award, e.g., an entry in the funder's award database, or the awarded project's homepage.
+- **required**: One of `doi`, `number`, `title`
+- **description**: A funding award.
+- **usage**: see [`funding`](#funding)
 
 ### `$defs.city`
 
@@ -1249,6 +1325,25 @@ authors:
         fax: +12-3456-7890
         given-names: Stephan
     ```
+
+### `$defs.funder`
+
+- **type**: `object` with the following keys:
+    - [`name`](#defsstrictish-string) - The name of the funder. Recommended.
+    - [`doi`](#defsdoi) - The CrossRef Open Funder Registry DOI for the funder. Recommended if 'ror' unavailable.
+    - [`ror`](#defsror) - The Research Organization Registry identifier for the funder. Recommended; preferred over 'doi'.
+- **required**: One of `ror`, `doi`, `name`
+- **description**: A funder.
+- **usage**: see [`funding`](#funding)
+
+### `$defs.funding`
+
+- **type**: `object` with the following keys:
+    - [`award`](#defsaward) - The financial contribution or award provided as part of the funding. Recommended.
+    - [`funder`](#defsfunder) - The funder providing the funding.
+- **required**: `award`, `funder`
+- **description**: Funding information.
+- **usage**: see [`funding`](#funding)
 
 ### `$defs.identifier`
 
@@ -4316,7 +4411,7 @@ When there are multiple licenses, it is assumed their relationship is OR, not AN
 
 - **type**: `string` with pattern [`"^(\\S+)( \\S+)*$"`](https://regex101.com/r/SyW84W/1)
 - **required**: N/A
-- **description**: Nonempty string without any leading spaces, trailing spaces or double spaces.
+- **description**: Non-empty string without leading, trailing or consecutive spaces. Values consisting only of digits must be enclosed in quotation marks to be valid.
 - **usage**:<br><br>
     ```yaml
     abstract: This is the abstract. It can't have leading spaces, trailing spaces, or doubles spaces.

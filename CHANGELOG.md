@@ -9,8 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
-- Added `affiliation` key to definition of `entity`. Issue [#479](https://github.com/citation-file-format/citation-file-format/issues/479); PR [#485](https://github.com/citation-file-format/citation-file-format/pull/485).
-- Added `ror` key to definition of `entity` as identifier for organizations. Issue [#480](https://github.com/citation-file-format/citation-file-format/issues/480); PR [#484](https://github.com/citation-file-format/citation-file-format/pull/484).
+- Added `funding` property that takes an array of `funding` objects consisting of required `funder` and `award` objects; Issue [#491](https://github.com/citation-file-format/citation-file-format/issues/491); PR [#598](https://github.com/citation-file-format/citation-file-format/pull/598)
+- Added `affiliation` property to definition of `entity`. Issue [#479](https://github.com/citation-file-format/citation-file-format/issues/479); PR [#485](https://github.com/citation-file-format/citation-file-format/pull/485).
+- Added `ror` property to definition of `entity` as identifier for organizations. Issue [#480](https://github.com/citation-file-format/citation-file-format/issues/480); PR [#484](https://github.com/citation-file-format/citation-file-format/pull/484).
 - Added more license identifiers from SPDX. Issue [#454](https://github.com/citation-file-format/citation-file-format/issues/454); PR [#461](https://github.com/citation-file-format/citation-file-format/pull/461).
 - Added machine readable relation qualifiers to `identifiers` using terminology from DataCite v4.4; PR [#459](https://github.com/citation-file-format/citation-file-format/pull/459).
 - Added `contributors` field. Issue [#66](https://github.com/citation-file-format/citation-file-format/issues/66), [#84](https://github.com/citation-file-format/citation-file-format/issues/84); PR [#439](https://github.com/citation-file-format/citation-file-format/pull/439).
@@ -27,7 +28,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
-- Removed uniqueness requirement on instances of `person`. Issue [#472](https://github.com/citation-file-format/citation-file-format/issues/472); PR [#482](https://github.com/citation-file-format/citation-file-format/pull/482). Affected keys are:
+- Removed uniqueness requirement on instances of `person`. Issue [#472](https://github.com/citation-file-format/citation-file-format/issues/472); PR [#482](https://github.com/citation-file-format/citation-file-format/pull/482). Affected properties are:
     1. `references.authors`
     2. `references.contact`
     3. `references.editors`
@@ -48,7 +49,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - introduced `preferred-citation`
 - root document now has `type:` `software` or `dataset`
-- `identifiers` have gained an optional key `description`
+- `identifiers` have gained an optional property `description`
 - added regex validation for identifiers of type `swh`
 - `description`s and `examples` added to schema
 - schema has more checks for empty strings or empty arrays (e.g. `authors`, `abstract`, `keywords`)
@@ -91,7 +92,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 
 - Link to concept DOI rather than single version DOI (https://github.com/citation-file-format/citation-file-format.github.io/commit/4a55d34fc7fb760a0930c2f934f97d4cbe1eb52f)
-- Note arbitrary order of keys (https://github.com/citation-file-format/citation-file-format.github.io/commit/aa63008257011c86f120a6498abaa9c08e04ce0d)
+- Note arbitrary order of properties (https://github.com/citation-file-format/citation-file-format.github.io/commit/aa63008257011c86f120a6498abaa9c08e04ce0d)
 - Add Neil Chue Hong to authors
 - Add Jurriaan Spaaks to authors
 
@@ -106,7 +107,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Fixed
 
 - Fix examples in versions 1.0.0 and 1.0.1 (https://github.com/citation-file-format/citation-file-format/issues/41)
-- Indicate required keys for software metadata in the specifications document (https://github.com/citation-file-format/citation-file-format/issues/42)
+- Indicate required properties for software metadata in the specifications document (https://github.com/citation-file-format/citation-file-format/issues/42)
 - Add known bugs to specifications versions 1.0.0 and 1.0.1 (https://github.com/citation-file-format/citation-file-format.github.io/commit/de801adaf86496d4d1948f90e61a699de208508f)
 
 ## [1.0.1] - 2017-12-18

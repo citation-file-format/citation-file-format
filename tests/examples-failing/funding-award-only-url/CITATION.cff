@@ -1,0 +1,10 @@
+authors:
+  - name: The author name
+cff-version: "1.3.0"
+funding:
+  - funder:
+      name: Funder
+    award:
+      url: https://example.com
+message: The message
+title: The title

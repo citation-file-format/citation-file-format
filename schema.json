@@ -33,6 +33,46 @@
             "$ref": "#/$defs/strictish-string",
             "description": "An alias."
         },
+        "award": {
+            "additionalProperties": false,
+            "anyOf": [
+                {
+                    "required": [
+                        "doi"
+                    ]
+                },
+                {
+                    "required": [
+                        "number"
+                    ]
+                },
+                {
+                    "required": [
+                        "title"
+                    ]
+                }
+            ],
+            "description": "A financial contribution or award.",
+            "properties": {
+                "doi": {
+                    "$ref": "#/$defs/doi",
+                    "description": "The DOI for the award. Recommended."
+                },
+                "number": {
+                    "$ref": "#/$defs/strictish-string",
+                    "description": "The award number. Recommended."
+                },
+                "title": {
+                    "$ref": "#/$defs/strictish-string",
+                    "description": "The title of the award. Recommended."
+                },
+                "url": {
+                    "$ref": "#/$defs/url",
+                    "description": "A URL resolving to the primary resource for the award, e.g., an entry in the funder's award database, or the awarded project's homepage."
+                }
+            },
+            "type": "object"
+        },
         "city": {
             "$ref": "#/$defs/strictish-string",
             "description": "A city"
@@ -397,6 +437,60 @@
         "fax": {
             "$ref": "#/$defs/strictish-string",
             "description": "A fax number."
+        },
+        "funder": {
+            "additionalProperties": false,
+            "anyOf": [
+                {
+                    "required": [
+                        "ror"
+                    ]
+                },
+                {
+                    "required": [
+                        "doi"
+                    ]
+                },
+                {
+                    "required": [
+                        "name"
+                    ]
+                }
+            ],
+            "description": "An organization or individual providing funding.",
+            "properties": {
+                "doi": {
+                    "$ref": "#/$defs/doi",
+                    "description": "The CrossRef Open Funder Registry DOI for the funder. Recommended if 'ror' unavailable."
+                },
+                "name": {
+                    "$ref": "#/$defs/strictish-string",
+                    "description": "The name of the funder. Recommended."
+                },
+                "ror": {
+                    "$ref": "#/$defs/ror",
+                    "description": "The Research Organization Registry identifier for the funder. Recommended; preferred over 'doi'."
+                }
+            },
+            "type": "object"
+        },
+        "funding": {
+            "additionalProperties": false,
+            "description": "Funding information.",
+            "properties": {
+                "award": {
+                    "$ref": "#/$defs/award",
+                    "description": "The financial contribution or award provided as part of the funding. Recommended."
+                },
+                "funder": {
+                    "$ref": "#/$defs/funder",
+                    "description": "The funder providing the funding."
+                }
+            },
+            "required": [
+                "funder"
+            ],
+            "type": "object"
         },
         "identifier": {
             "description": "An identifier for a work.",
@@ -2047,7 +2141,7 @@
             "type": "string"
         },
         "strictish-string": {
-            "description": "String of length greater than 1 character, with a regular expression to avoid leading spaces, trailing spaces, or middle double spaces",
+            "description": "Non-empty string without leading, trailing or consecutive spaces. Values consisting only of digits must be enclosed in quotation marks to be valid.",
             "minLength": 1,
             "pattern": "^(\\S+)( \\S+)*$",
             "type": "string"
@@ -2088,7 +2182,7 @@
     "$id": "https://citation-file-format.github.io/1.3.0/schema.json",
     "$schema": "https://json-schema.org/draft/2019-09/schema",
     "additionalProperties": false,
-    "description": "A file with citation metadata for software or datasets.",
+    "description": "A file with citation metadata for software or datasets. Descriptions may include recommendations for software citation metadata providers. 'Recommended' indicates that a value should be provided whenever available; 'preferred over <property>' indicates a preference between alternatives; 'if <property> unavailable' indicates a conditional recommendation.",
     "properties": {
         "abstract": {
             "$ref": "#/$defs/strictish-string",
@@ -2159,6 +2253,15 @@
         },
         "doi": {
             "$ref": "#/$defs/doi"
+        },
+        "funding": {
+            "description": "Funding information for the software or dataset.",
+            "items": {
+                "$ref": "#/$defs/funding"
+            },
+            "minItems": 1,
+            "type": "array",
+            "uniqueItems": true
         },
         "identifiers": {
             "description": "The identifiers of the software or dataset.",
